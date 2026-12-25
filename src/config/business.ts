@@ -1,0 +1,44 @@
+/**
+ * Single source of truth for business information.
+ * Edit here — nothing else in the codebase hard-codes contact details.
+ */
+export const business = {
+  name: "AHUJA MOBILES",
+  shortName: "AHUJA",
+  descriptor: "Mobiles",
+  tagline: "The Complete Mobile Shop.",
+  positioning: "Specialist in Computerised Repairing & Spare Parts.",
+  contactPerson: "Manoj D. Ahuja",
+  phone: {
+    display: "+91 98224 50850",
+    e164: "+919822450850",
+    whatsapp: "919822450850",
+  },
+  address: {
+    line1: "10, Maruti Complex, Near Bharat Talkies",
+    line2: "Ulhasnagar 421003, Maharashtra, India",
+    full: "10, Maruti Complex, Near Bharat Talkies, Ulhasnagar 421003, Maharashtra, India",
+  },
+  hours: {
+    open: "11:00 AM",
+    close: "9:00 PM",
+    closedDay: "Monday",
+    schedule: [
+      { day: "Tuesday – Sunday", time: "11:00 AM – 9:00 PM" },
+      { day: "Monday", time: "Closed" },
+    ],
+  },
+  /**
+   * PENDING OWNER CONFIRMATION.
+   * "15+ years at this location" must be verified before it is published.
+   * Set `confirmed: true` and the copy appears automatically.
+   */
+  experience: { confirmed: false, label: "15+ years at this location" },
+  /** Only add socials that have been supplied and verified. */
+  social: [] as { label: string; href: string }[],
+  /** Future phase. NOT advertised today. */
+  b2bEnabled: false,
+} as const;
+
+export const whatsappMessage =
+  "Hello AHUJA MOBILES, I would like to enquire about a mobile repair.";
