@@ -1,6 +1,7 @@
 import { Header, MobileActionBar } from "@/components/Header";
 import { Hero } from "@/sections/Hero";
 import { About, Services, Workshop, Store, Accessories } from "@/sections/Story";
+import { LocalArea } from "@/sections/Local";
 import { Trust, Process, Contact, Footer } from "@/sections/Closing";
 
 export default function Home() {
@@ -16,6 +17,7 @@ export default function Home() {
         <Accessories />
         <Trust />
         <Process />
+        <LocalArea />
         <Contact />
       </main>
       <Footer />

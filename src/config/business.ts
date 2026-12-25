@@ -3,6 +3,9 @@
  * Edit here — nothing else in the codebase hard-codes contact details.
  */
 export const business = {
+  siteUrl: "https://ahujamobiles.com",
+  /** Nearby towns for local search. The shop itself is in Ulhasnagar. */
+  nearbyAreas: ["Ulhasnagar", "Kalyan", "Ambernath", "Badlapur", "Vithalwadi", "Shahad"],
   name: "AHUJA MOBILES",
   shortName: "AHUJA",
   descriptor: "Mobiles",
