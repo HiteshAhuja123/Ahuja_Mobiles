@@ -1,6 +1,7 @@
 import { ArrowDownRight, MessageCircle, Phone } from "lucide-react";
 import { Button } from "@/components/Button";
 import { PhoneRepair } from "@/components/PhoneRepair";
+import { AhujaLogo } from "@/components/Wordmark";
 import { Reveal, RevealText } from "@/components/Motion";
 import { links } from "@/lib/links";
 import { business } from "@/config/business";
@@ -41,7 +42,7 @@ export function Hero() {
       {/* Mega wordmark — the brand as architecture */}
       <div className="relative -mt-[6vw] select-none lg:mt-2" aria-hidden>
         <div className="container-x">
-          <div className="t-mega -mb-[0.06em] text-center text-slate lg:text-left">AHUJA</div>
+          <AhujaLogo className="mb-1 h-auto w-full text-slate" />
         </div>
       </div>
       <div className="container-x relative z-10 flex items-center justify-between border-t border-slate/15 py-4 text-[0.7rem] font-bold uppercase tracking-[0.2em] text-slate">

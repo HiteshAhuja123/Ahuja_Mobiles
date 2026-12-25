@@ -1,6 +1,7 @@
 "use client";
 
 import { motion, useReducedMotion } from "motion/react";
+import { AhujaLogo } from "@/components/Wordmark";
 
 /**
  * TEMPORARY hero graphic (illustration, not a photograph).
@@ -16,7 +17,7 @@ export function PhoneRepair() {
           <div className="absolute left-1/2 top-2.5 z-10 h-5 w-20 -translate-x-1/2 rounded-full bg-slate" />
           {/* clean glass */}
           <div className="absolute inset-0 flex flex-col items-center justify-center gap-2">
-            <span className="font-display text-[2.2rem] font-extrabold tracking-[-0.06em] text-slate">AHUJA</span>
+            <AhujaLogo className="h-5 text-slate" />
             <span className="text-[0.45rem] font-bold uppercase tracking-[0.6em] text-bronze-deep">Mobiles</span>
           </div>
           {/* damaged glass, wiped away */}
