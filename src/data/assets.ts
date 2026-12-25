@@ -9,6 +9,7 @@ export const assets = {
   },
   shop: {
     signage: { file: "shop/signage.jpg", alt: "AHUJA MOBILES shop signage at Maruti Complex" },
+    teamCounter: { file: "shop/team-counter.jpg", alt: "Inside AHUJA MOBILES counter and team" },
     counter: { file: "shop/counter.jpg", alt: "Customer-facing counter at AHUJA MOBILES" },
     interior: { file: "shop/interior.jpg", alt: "Inside the AHUJA MOBILES shop" },
     cabinet: { file: "shop/glass-cabinet.jpg", alt: "Glass display cabinet with products" },

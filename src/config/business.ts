@@ -36,7 +36,7 @@ export const business = {
    * "15+ years at this location" must be verified before it is published.
    * Set `confirmed: true` and the copy appears automatically.
    */
-  experience: { confirmed: false, label: "15+ years at this location" },
+  experience: { confirmed: true, since: 2005, label: "Est. 2005 · Over two decades of mobile repair expertise" },
   /** Only add socials that have been supplied and verified. */
   social: [] as { label: string; href: string }[],
   /** Future phase. NOT advertised today. */

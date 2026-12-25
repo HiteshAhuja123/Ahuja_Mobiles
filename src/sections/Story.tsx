@@ -14,9 +14,18 @@ export function About() {
           <Reveal><p className="t-eyebrow mb-5">Introducing AHUJA</p></Reveal>
           <Reveal delay={0.1}>
             <Photo
-              file={assets.shop.signage.file}
-              alt={assets.shop.signage.alt}
-              className="aspect-[4/5] rounded-[1.25rem] lg:rounded-[1.5rem]"
+              file={assets.shop.counter.file}
+              alt={assets.shop.counter.alt}
+              className="aspect-[4/3] rounded-[1.25rem] lg:rounded-[1.5rem]"
+              sizes="(min-width:1024px) 40vw, 100vw"
+              position="top"
+            />
+          </Reveal>
+          <Reveal delay={0.2} className="mt-4">
+            <Photo
+              file={assets.brand.card.file}
+              alt={assets.brand.card.alt}
+              className="aspect-[3/2] rounded-[1.25rem] border border-slate/10 lg:rounded-[1.5rem]"
               sizes="(min-width:1024px) 40vw, 100vw"
             />
           </Reveal>
@@ -40,7 +49,7 @@ export function About() {
           </div>
           {business.experience.confirmed && (
             <Reveal delay={0.3}>
-              <p className="mt-10 font-display text-5xl font-extrabold tracking-tighter text-slate">
+              <p className="mt-10 font-display text-2xl font-bold tracking-tight text-slate sm:text-3xl">
                 {business.experience.label}
               </p>
             </Reveal>
@@ -129,9 +138,9 @@ export function Store() {
           <Reveal delay={0.2}><p className="t-lead max-w-sm">Maruti Complex, near Bharat Talkies. Counter, shelves and glass cabinets, in person.</p></Reveal>
         </div>
         <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-12 lg:grid-rows-2">
-          <Photo file={s.counter.file} alt={s.counter.alt} className="col-span-2 aspect-[4/3] rounded-2xl lg:col-span-7 lg:row-span-2 lg:aspect-auto lg:min-h-[34rem]" sizes="(min-width:1024px) 58vw, 100vw" />
+          <Photo file={s.teamCounter.file} alt={s.teamCounter.alt} className="col-span-2 aspect-[4/3] rounded-2xl lg:col-span-7 lg:row-span-2 lg:aspect-auto lg:min-h-[34rem]" sizes="(min-width:1024px) 58vw, 100vw" position="center" />
           <Photo file={s.interior.file} alt={s.interior.alt} className="aspect-square rounded-2xl lg:col-span-5 lg:aspect-auto" sizes="(min-width:1024px) 40vw, 50vw" />
-          <Photo file={s.cabinet.file} alt={s.cabinet.alt} className="aspect-square rounded-2xl lg:col-span-5 lg:aspect-auto" sizes="(min-width:1024px) 40vw, 50vw" />
+          <Photo file={assets.accessories.covers.file} alt={assets.accessories.covers.alt} className="aspect-square rounded-2xl lg:col-span-5 lg:aspect-auto" sizes="(min-width:1024px) 40vw, 50vw" />
         </div>
       </div>
     </section>

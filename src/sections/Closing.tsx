@@ -2,6 +2,8 @@ import { MessageCircle, Phone, MapPin, Clock } from "lucide-react";
 import { Reveal, RevealText } from "@/components/Motion";
 import { Button } from "@/components/Button";
 import { Wordmark } from "@/components/Wordmark";
+import { Photo } from "@/components/Photo";
+import { assets } from "@/data/assets";
 import { processSteps, navigation, services } from "@/data/services";
 import { links } from "@/lib/links";
 import { business } from "@/config/business";
@@ -92,6 +94,14 @@ export function Contact() {
               ))}
             </dl>
             <p className="mt-4 text-sm text-muted">Weekly holiday: {business.hours.closedDay}.</p>
+            <div className="mt-6 overflow-hidden rounded-xl border border-slate/10">
+              <Photo
+                file={assets.brand.card.file}
+                alt={assets.brand.card.alt}
+                className="aspect-[3/2] w-full"
+                sizes="(min-width:1024px) 38vw, 100vw"
+              />
+            </div>
           </div>
         </div>
       </div>

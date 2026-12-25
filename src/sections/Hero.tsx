@@ -1,4 +1,4 @@
-import { ArrowDownRight, MessageCircle, Phone } from "lucide-react";
+import { ArrowDownRight, MessageCircle } from "lucide-react";
 import { Button } from "@/components/Button";
 import { PhoneRepair } from "@/components/PhoneRepair";
 import { AhujaLogo } from "@/components/Wordmark";
@@ -13,21 +13,21 @@ export function Hero() {
         <div className="lg:col-span-7">
           <Reveal>
             <p className="t-eyebrow mb-5 flex items-center gap-3">
-              <span className="h-px w-8 bg-bronze" /> Mobile repair · Ulhasnagar
+              <span className="h-px w-8 bg-bronze" /> Mobile repair · Ulhasnagar · Est. 2005
             </p>
           </Reveal>
-          <RevealText as="h1" className="t-hero text-slate" text="Your phone deserves a second life." delay={0.1} />
+          <RevealText as="h1" className="t-hero text-slate" text="Your Phone. Our Expertise." delay={0.1} />
           <Reveal delay={0.5}>
             <p className="t-lead mt-6 max-w-md">
-              Precision repair for iPhone and Android, done by hand under the microscope. Ulhasnagar&apos;s complete mobile shop.
+              From cracked displays to complex hardware issues, discover professional mobile repair solutions at AHUJA MOBILES.
             </p>
           </Reveal>
           <Reveal delay={0.65} className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href={links.whatsapp()} target="_blank" rel="noopener noreferrer">
-              <MessageCircle size={18} aria-hidden /> Enquire on WhatsApp
+            <Button href="#repairs">
+              Explore repairs <ArrowDownRight size={18} aria-hidden />
             </Button>
-            <Button href={links.call} variant="secondary">
-              <Phone size={18} aria-hidden /> Call the shop
+            <Button href={links.whatsapp()} target="_blank" rel="noopener noreferrer" variant="secondary">
+              <MessageCircle size={18} aria-hidden /> WhatsApp enquiry
             </Button>
           </Reveal>
         </div>
