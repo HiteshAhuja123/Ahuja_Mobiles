@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Sora, Manrope } from "next/font/google";
+import { Analytics } from "@/components/Analytics";
 import "./globals.css";
 import { business } from "@/config/business";
 import { faqs } from "@/sections/Local";
@@ -60,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
         {children}
+        <Analytics />
       </body>
     </html>
   );
