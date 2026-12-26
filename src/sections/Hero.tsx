@@ -12,8 +12,8 @@ export function Hero() {
       <div className="container-x relative z-10 grid flex-1 gap-8 pb-6 lg:grid-cols-12 lg:items-start lg:pt-10">
         <div className="lg:col-span-7">
           <Reveal>
-            <p className="t-eyebrow mb-5 flex items-center gap-3">
-              <span className="h-px w-8 bg-bronze" /> Mobile repair · Ulhasnagar · Est. 2005
+            <p className="t-eyebrow mb-5">
+              Mobile repair · Ulhasnagar · Est. 2005
             </p>
           </Reveal>
           <RevealText as="h1" className="t-hero text-slate" text="Your Phone. Our Expertise." delay={0.1} />
@@ -32,7 +32,7 @@ export function Hero() {
           </Reveal>
         </div>
 
-        <div className="relative z-10 -mb-4 flex justify-center lg:col-span-5 lg:justify-end lg:pt-4">
+        <div className="relative z-10 flex justify-center lg:col-span-5 lg:justify-end lg:pt-4">
           <Reveal delay={0.35} y={60}>
             <PhoneRepair />
           </Reveal>
@@ -40,7 +40,7 @@ export function Hero() {
       </div>
 
       {/* Mega wordmark — the brand as architecture */}
-      <div className="relative -mt-[6vw] select-none lg:mt-2" aria-hidden>
+      <div className="relative mt-6 select-none lg:mt-4" aria-hidden>
         <div className="container-x">
           <AhujaLogo className="mb-1 h-auto w-full text-slate" />
         </div>
