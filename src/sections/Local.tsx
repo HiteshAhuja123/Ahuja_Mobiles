@@ -1,24 +1,6 @@
 import { Reveal, RevealText } from "@/components/Motion";
 import { business } from "@/config/business";
-
-export const faqs = [
-  {
-    q: "Where is the AHUJA MOBILES repair shop?",
-    a: "10, Maruti Complex, Near Bharat Talkies, Ulhasnagar 421003, Maharashtra. It is easy to reach from Kalyan, Ambernath, Badlapur, Vithalwadi and Shahad.",
-  },
-  {
-    q: "What are the shop timings?",
-    a: "11:00 AM to 9:00 PM, Tuesday to Sunday. The shop is closed on Monday.",
-  },
-  {
-    q: "Do you repair iPhones and Android phones?",
-    a: "Yes. We repair displays, batteries, charging ports and other hardware faults on iPhone and Android phones. Message us your model and the problem first, because availability depends on the model.",
-  },
-  {
-    q: "How do I get a quote for my repair?",
-    a: "Contact us on WhatsApp or call, or visit the shop. We assess the phone and discuss the repair with you before anything proceeds.",
-  },
-];
+import { homeFaqs } from "@/data/servicePages";
 
 export function LocalArea() {
   return (
@@ -43,7 +25,7 @@ export function LocalArea() {
         <div className="lg:col-span-7">
           <h3 className="sr-only">Frequently asked questions</h3>
           <dl className="divide-y divide-slate/15 border-y border-slate/15">
-            {faqs.map((f) => (
+            {homeFaqs.map((f) => (
               <details key={f.q} className="group py-5">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg font-bold tracking-tight text-slate">
                   <dt>{f.q}</dt>

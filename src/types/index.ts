@@ -5,6 +5,8 @@ export type Service = {
   /** Short, non-exhaustive notes. Do not imply every model is supported. */
   notes: string[];
   whatsappMessage: string;
+  /** slug of the dedicated service page, if any */
+  pageSlug?: string;
 };
 
 export type Accessory = { id: string; label: string; note?: string };

@@ -4,6 +4,7 @@ import type { Service, Accessory, ProcessStep } from "@/types";
 export const services: Service[] = [
   {
     id: "display",
+    pageSlug: "mobile-display-replacement-ulhasnagar",
     title: "Display replacement",
     summary: "Cracked, dim or unresponsive screens, assessed and discussed before any work begins.",
     notes: ["iPhone & Android", "Availability depends on the model"],
@@ -11,6 +12,7 @@ export const services: Service[] = [
   },
   {
     id: "battery",
+    pageSlug: "mobile-battery-replacement-ulhasnagar",
     title: "Battery",
     summary: "Draining fast, shutting down or swelling. We check the battery and the circuit around it.",
     notes: ["Repair or replacement", "Assessed on inspection"],
@@ -18,6 +20,7 @@ export const services: Service[] = [
   },
   {
     id: "charging",
+    pageSlug: "mobile-charging-port-repair-ulhasnagar",
     title: "Charging port & connectors",
     summary: "Loose, dirty or damaged ports and connectors that stop your phone charging reliably.",
     notes: ["Connector repair", "Charging faults diagnosed"],
@@ -25,6 +28,7 @@ export const services: Service[] = [
   },
   {
     id: "iphone",
+    pageSlug: "iphone-repair-ulhasnagar",
     title: "iPhone repairs",
     summary: "Hands-on repair work for iPhone hardware issues.",
     notes: ["Model-specific", "Ask before visiting"],
@@ -32,6 +36,7 @@ export const services: Service[] = [
   },
   {
     id: "android",
+    pageSlug: "android-phone-repair-ulhasnagar",
     title: "Android repairs",
     summary: "Repair work across Android smartphones, from everyday faults to harder hardware problems.",
     notes: ["Model-specific", "Ask before visiting"],
@@ -39,6 +44,7 @@ export const services: Service[] = [
   },
   {
     id: "board",
+    pageSlug: "mobile-motherboard-repair-ulhasnagar",
     title: "Motherboard & precision repair",
     summary: "Microscope-assisted, component-level work with soldering and hot-air rework equipment.",
     notes: ["Case-by-case", "Assessed on the bench"],
@@ -63,10 +69,10 @@ export const processSteps: ProcessStep[] = [
 ];
 
 export const navigation = [
-  { label: "About", href: "#about" },
-  { label: "Repairs", href: "#repairs" },
-  { label: "Workshop", href: "#workshop" },
-  { label: "Store", href: "#store" },
-  { label: "Process", href: "#process" },
-  { label: "Contact", href: "#contact" },
+  { label: "About", href: "/#about" },
+  { label: "Repairs", href: "/#repairs" },
+  { label: "Workshop", href: "/#workshop" },
+  { label: "Store", href: "/#store" },
+  { label: "Process", href: "/#process" },
+  { label: "Contact", href: "/#contact" },
 ];

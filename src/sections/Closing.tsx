@@ -4,7 +4,9 @@ import { Button } from "@/components/Button";
 import { Wordmark } from "@/components/Wordmark";
 import { Photo } from "@/components/Photo";
 import { assets } from "@/data/assets";
-import { processSteps, navigation, services } from "@/data/services";
+import Link from "next/link";
+import { processSteps, navigation } from "@/data/services";
+import { servicePages } from "@/data/servicePages";
 import { links } from "@/lib/links";
 import { business } from "@/config/business";
 
@@ -129,7 +131,7 @@ export function Footer() {
           <div>
             <h3 className="t-eyebrow !text-bronze mb-4">Repairs</h3>
             <ul className="space-y-2.5 text-sm font-semibold text-ivory/80">
-              {services.map((s) => <li key={s.id}><a className="hover:text-white" href="#repairs">{s.title}</a></li>)}
+              {servicePages.map((s) => <li key={s.slug}><Link className="hover:text-white" href={`/services/${s.slug}`}>{s.title}</Link></li>)}
             </ul>
           </div>
           <div className="col-span-2 lg:col-span-1">

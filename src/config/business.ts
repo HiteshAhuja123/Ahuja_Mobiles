@@ -3,7 +3,11 @@
  * Edit here — nothing else in the codebase hard-codes contact details.
  */
 export const business = {
-  siteUrl: "https://ahujamobiles.com",
+  /** Canonical host. Vercel redirects the bare domain to www, so www is canonical. */
+  siteUrl: "https://www.ahujamobiles.com",
+  establishedYear: 2005,
+  /** Allow AI model-training crawlers (GPTBot, Google-Extended, CCBot...). Search crawlers are always allowed. */
+  allowAiTrainingCrawlers: true,
   /** Nearby towns for local search. The shop itself is in Ulhasnagar. */
   nearbyAreas: ["Ulhasnagar", "Kalyan", "Ambernath", "Badlapur", "Vithalwadi", "Shahad"],
   name: "AHUJA MOBILES",

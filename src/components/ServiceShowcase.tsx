@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { ArrowUpRight, Plus } from "lucide-react";
 import type { Service } from "@/types";
+import Link from "next/link";
 import { links } from "@/lib/links";
 
 /** Interactive service index: editorial list on the left, live detail panel on the right (accordion on mobile). */
@@ -91,6 +92,11 @@ export function ServiceShowcase({ items }: { items: Service[] }) {
               >
                 Ask about this <ArrowUpRight size={18} aria-hidden />
               </a>
+              {current.pageSlug && (
+                <Link href={`/services/${current.pageSlug}`} className="ml-3 mt-10 inline-flex min-h-12 items-center text-sm font-bold text-ivory underline decoration-bronze decoration-2 underline-offset-4">
+                  Read more
+                </Link>
+              )}
             </motion.div>
           </AnimatePresence>
         </div>
@@ -116,6 +122,11 @@ function Detail({ s }: { s: Service }) {
       >
         Ask about this on WhatsApp <ArrowUpRight size={16} aria-hidden />
       </a>
+      {s.pageSlug && (
+        <Link href={`/services/${s.pageSlug}`} className="mt-1 flex min-h-11 items-center text-sm font-bold text-muted underline decoration-slate/30 underline-offset-4">
+          Read more about this repair
+        </Link>
+      )}
     </div>
   );
 }

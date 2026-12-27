@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { Menu, X, Phone, MessageCircle } from "lucide-react";
@@ -37,9 +38,9 @@ export function Header() {
         }`}
       >
         <div className="container-x flex h-16 items-center justify-between">
-          <a href="#top" aria-label="AHUJA Mobiles — home" onClick={() => setOpen(false)}>
+          <Link href="/#top" aria-label="AHUJA Mobiles — home" onClick={() => setOpen(false)}>
             <Wordmark size="sm" />
-          </a>
+          </Link>
 
           <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
             {navigation.map((n) => (
