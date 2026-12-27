@@ -1,10 +1,19 @@
-import { ArrowDownRight, MessageCircle } from "lucide-react";
+import { ArrowDownRight, BatteryCharging, Cpu, MessageCircle, PlugZap, Smartphone, Wrench, Microscope } from "lucide-react";
 import { Button } from "@/components/Button";
 import { PhoneRepair } from "@/components/PhoneRepair";
 import { AhujaLogo } from "@/components/Wordmark";
 import { Reveal, RevealText } from "@/components/Motion";
 import { links } from "@/lib/links";
 import { business } from "@/config/business";
+
+const quick = [
+  { icon: Smartphone, label: "Display" },
+  { icon: BatteryCharging, label: "Battery" },
+  { icon: PlugZap, label: "Charging port" },
+  { icon: Cpu, label: "Motherboard" },
+  { icon: Microscope, label: "Micro-soldering" },
+  { icon: Wrench, label: "iPhone & Android" },
+];
 
 export function Hero() {
   return (
@@ -22,7 +31,22 @@ export function Hero() {
               From cracked displays to complex hardware issues, discover professional mobile repair solutions at AHUJA MOBILES.
             </p>
           </Reveal>
-          <Reveal delay={0.65} className="mt-8 flex flex-col gap-3 sm:flex-row">
+          <Reveal delay={0.6} className="mt-7">
+            <ul className="grid grid-cols-3 gap-2 sm:max-w-md" aria-label="Repairs we handle">
+              {quick.map(({ icon: Icon, label }) => (
+                <li key={label}>
+                  <a
+                    href="#repairs"
+                    className="flex h-full min-h-[5.25rem] flex-col items-start justify-between gap-3 rounded-2xl border border-slate/12 bg-white/70 p-3 transition active:scale-[0.97] hover:border-slate/40 hover:bg-white"
+                  >
+                    <Icon size={20} strokeWidth={1.8} className="text-bronze-deep" aria-hidden />
+                    <span className="text-[0.78rem] font-bold leading-tight tracking-tight text-slate">{label}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </Reveal>
+          <Reveal delay={0.7} className="mt-8 hidden gap-3 sm:flex">
             <Button href="#repairs">
               Explore repairs <ArrowDownRight size={18} aria-hidden />
             </Button>

@@ -38,7 +38,7 @@ export function Wordmark({
   size?: "sm" | "md" | "lg";
   className?: string;
 }) {
-  const h = { sm: "h-[1rem]", md: "h-6", lg: "h-9" }[size];
+  const h = { sm: "h-[1.35rem]", md: "h-7", lg: "h-10" }[size];
   return (
     <span
       className={cn("inline-flex flex-col leading-none", tone === "dark" ? "text-slate" : "text-ivory", className)}
@@ -47,7 +47,7 @@ export function Wordmark({
       <span
         aria-hidden
         className={cn(
-          "mt-[0.55em] text-[0.56rem] font-bold uppercase tracking-[0.62em]",
+          "mt-[0.5em] text-[0.62rem] font-bold uppercase tracking-[0.66em]",
           tone === "dark" ? "text-bronze-deep" : "text-bronze",
         )}
       >
